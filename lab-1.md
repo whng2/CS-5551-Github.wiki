@@ -1,0 +1,4 @@
+Milestone 1 burndown chart.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%201/Documentation/CS%205551%20lab%201%20Milestone%201%20burndown%20chart.png)
+Milestone 2 burndown chart.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%201/Documentation/CS%205551%20lab%201%20Milestone%202%20burndown%20chart.png)
+Milestone 3 burndown chart.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%201/Documentation/CS%205551%20lab%201%20Milestone%203%20burndown%20chart.png)
+diagram.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%201/Documentation/CS5551%20lab%201%20diagram.png)
