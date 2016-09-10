@@ -1,0 +1,6 @@
+Create account.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%202/Documentation/Create%20account.png)
+Log in.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%202/Documentation/Log%20in.png)
+Map section.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%202/Documentation/Map%20section.png)
+Weather Map Combine 1.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%202/Documentation/Weather%20Map%20Combine%201.png)
+Weather Map Combine 2.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%202/Documentation/Weather%20Map%20Combine%202.png)
+Weather section.png:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%202/Documentation/Weather%20section.png)
