@@ -2,7 +2,7 @@ Welcome to the CS-5551-Github wiki!
 
 CS 5551 lab 1:https://github.com/whng2/CS-5551-Github/wiki/lab-1
 
-CS 5551 lab 2: 
+CS 5551 lab 2: https://github.com/whng2/CS-5551-Github/wiki/Lab-2
 
 CS 5551 lab 3
 
