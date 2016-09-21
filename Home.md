@@ -6,7 +6,7 @@ CS 5551 lab 2: https://github.com/whng2/CS-5551-Github/wiki/Lab-2
 
 CS 5551 lab 3: https://github.com/whng2/CS-5551-Github/wiki/Lab-3
 
-CS 5551 lab 4
+CS 5551 lab 4: https://github.com/whng2/CS-5551-Github/wiki/Lab-4
 
 CS 5551 lab 5
 
