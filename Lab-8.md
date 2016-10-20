@@ -1,0 +1,6 @@
+1:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%208/documentation/1.png)
+1Result: ![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%208/documentation/1test.png)
+2:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%208/documentation/2.png)
+2Result:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%208/documentation/2test.png)
+Junit1:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%208/documentation/JUnitTest1.png)
+Junit2:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%208/documentation/JunitTest2.png)
