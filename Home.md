@@ -18,8 +18,4 @@ CS 5551 lab 8: https://github.com/whng2/CS-5551-Github/wiki/Lab-8
 
 CS 5551 lab 9: https://github.com/whng2/CS-5551-Github/wiki/Lab-9
 
-CS 5551 lab 10
-
-CS 5551 lab 11
-
-CS 5551 lab 12
+CS 5551 lab 10: https://github.com/whng2/CS-5551-Github/wiki/Lab-10
