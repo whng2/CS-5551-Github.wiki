@@ -3,4 +3,4 @@ Welcome page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/do
 Register page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-03%20at%205.36.06%20PM.png)
 Before delete page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-03%20at%205.48.27%20PM.png)
 After delete page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-03%20at%205.48.40%20PM.png)
-AWS upload:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-03%20at%206.59.02%20PM.png)
+AWS upload:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-03%20at%208.18.44%20PM.png)
