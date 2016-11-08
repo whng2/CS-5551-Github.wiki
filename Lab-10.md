@@ -1,4 +1,4 @@
-Login page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-07%20at%2011.28.02%20PM.png)
+Login page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-07%20at%2011.43.37%20PM.png)
 Register page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-07%20at%2011.43.37%20PM.png)
 Before delete page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-08%20at%2012.42.40%20AM.png)
 After delete page:![](https://github.com/whng2/CS-5551-Github/blob/master/Lab%2010/documentation/Screen%20Shot%202016-11-08%20at%2012.42.54%20AM.png)
